@@ -1,11 +1,32 @@
+## I review apps built with AI
 
-* 🛸  **Find the solutions to your business problems at [Vonwerk](https://vonwerk.com/offers)**
-* 🐦  Follow me on [X](https://x.com/mxmzb)
+For founders and small teams who built an app with Cursor, Claude Code, Lovable or a similar tool. I read the code, use the app the way your customer will, and tell you what's fragile, what's expensive and what's fine. You get a written report and a 30-minute call with me.
 
----
+**[See what the review covers, the price and how to book](https://maximzubarev.com/ai-code-review)**
 
-<h3>Testimonials</h3>
-<h1>❝</h1>
+The rest of my time I build agentic AI into products: agent architectures, human-in-the-loop flows and generative UI.
+
+## Where you can check my work
+
+- **[CopilotKit](https://github.com/CopilotKit/CopilotKit)**, the frontend stack for AI agents and generative UI (more than 39,000 stars): [90 merged pull requests](https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+author%3Amxmzb+is%3Amerged) and [76 reviews of other people's pull requests](https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+reviewed-by%3Amxmzb+-author%3Amxmzb).
+- **[AG-UI](https://github.com/ag-ui-protocol/ag-ui)**, the protocol that connects AI agents to frontend apps (more than 22,000 stars): [21 merged pull requests](https://github.com/ag-ui-protocol/ag-ui/pulls?q=is%3Apr+author%3Amxmzb+is%3Amerged) and [22 reviews](https://github.com/ag-ui-protocol/ag-ui/pulls?q=is%3Apr+reviewed-by%3Amxmzb+-author%3Amxmzb).
+
+Counts are from December 2026. Most of my other work is in private repositories.
+
+## What people I've worked with say
+
+> Maxim is a *fantastic* engineer. Among his many notable accomplishments, he brought CopilotKit to React Native, built it from zero, and it's now past 350,000 total downloads. A whole new community of mobile developers can now build with CopilotKit because of him. He often did the unglamorous work that makes a product enterprise-ready: self-hosted and cloud-marketplace deployments that just work, and agent conversations that stay fast and reliable even when they get huge. Maxim owns problems end-to-end and ships work that lasts. I'd hire him again in a heartbeat!
+>
+> **Jordan Ritter**, Co-Founder of Napster & CTO of CopilotKit
+
+> As a Forward Deployed Engineer at CopilotKit, Maxim was our link between Fortune 500 customers and the product. He worked side by side with their teams and turned what he heard into features that are part of CopilotKit today. Hand him a problem, and the next thing you hear is that it's fixed, shipped and documented.
+>
+> His range went well beyond that. He helped build our newer products, bringing AI agents into the apps and tools teams already work in, and he pushed our own team to work AI-natively by building tooling that made everyone faster. Engineers who think this carefully about the customer are rare, and he is one of them.
+>
+> **Atai Barkai**, CEO & Co-Founder of CopilotKit
+
+<details>
+<summary>6 more recommendations</summary>
 
 <table>
   <tr>
@@ -45,3 +66,9 @@ It has truly been a pleasure working with him, and I look forward to our future 
   </tr>
 </table>
 
+</details>
+
+---
+
+* 🛸  **Find the solutions to your business problems at [Vonwerk](https://vonwerk.com/offers)**
+* 🐦  Follow me on [X](https://x.com/mxmzb)
